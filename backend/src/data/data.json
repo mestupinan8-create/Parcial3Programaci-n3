@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "nextUserId": 5,
+    "nextReservationId": 5,
+    "nextTokenId": 2
+  },
+  "admin": {
+    "id": "admin-1",
+    "username": "admin",
+    "passwordHash": "demo123",
+    "name": "Administrador general",
+    "role": "admin",
+    "token": "admin-102bb0fe-3509-4436-9f74-0723770af584"
+  },
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Ana Perez",
+      "email": "ana@universidad.edu",
+      "passwordHash": "demo123",
+      "role": "student",
+      "token": "student-525ac2df-01c2-432e-9dd5-d3fb151458bf",
+      "createdAt": "2026-05-27T00:00:00.000Z"
+    },
+    {
+      "id": "user-2",
+      "name": "Luis Gomez",
+      "email": "luis@universidad.edu",
+      "passwordHash": "demo123",
+      "role": "teacher",
+      "token": "teacher-token-1",
+      "createdAt": "2026-05-27T00:00:00.000Z"
+    },
+    {
+      "id": "user-1779894110143",
+      "name": "Brayan Guzman",
+      "email": "brayan2@udi.edu.co",
+      "passwordHash": "aa1ced1b0db61a51936fce99f094a64715781fff2a728bf5f17a665d07d8f61b",
+      "role": "student",
+      "token": "student-98ee547a-eb42-4dd3-a40e-2356a182f1b9",
+      "createdAt": "2026-05-27T15:01:50.143Z"
+    },
+    {
+      "id": "user-1779894654478",
+      "name": "jhon william",
+      "email": "jhon6@udi.edu.co",
+      "passwordHash": "70a9ccdfa5f94bce8fc04c04bef6d2e70a780ffc8c7e58092f288257d1dea8ea",
+      "role": "teacher",
+      "token": "teacher-22818715-ec00-414c-a547-59d745e21dd9",
+      "createdAt": "2026-05-27T15:10:54.479Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-1",
+      "name": "Salon A1",
+      "building": "Bloque Norte",
+      "capacity": 24,
+      "equipment": [
+        "Proyector",
+        "Pizarra"
+      ],
+      "available": true,
+      "notes": "Ideal para tutorias y seminarios cortos"
+    },
+    {
+      "id": "room-2",
+      "name": "Salon A2",
+      "building": "Bloque Norte",
+      "capacity": 30,
+      "equipment": [
+        "Proyector",
+        "Audio"
+      ],
+      "available": true,
+      "notes": "Espacio amplio para talleres"
+    },
+    {
+      "id": "room-3",
+      "name": "Salon B1",
+      "building": "Bloque Centro",
+      "capacity": 18,
+      "equipment": [
+        "Pantalla",
+        "Mesa modular"
+      ],
+      "available": false,
+      "notes": "Perfecto para asesorias"
+    },
+    {
+      "id": "room-4",
+      "name": "Salon B2",
+      "building": "Bloque Centro",
+      "capacity": 32,
+      "equipment": [
+        "Proyector",
+        "Audio",
+        "Aire acondicionado"
+      ],
+      "available": true,
+      "notes": "Preferido para clases magistrales"
+    },
+    {
+      "id": "room-5",
+      "name": "Salon C1",
+      "building": "Bloque Sur",
+      "capacity": 20,
+      "equipment": [
+        "Pizarra",
+        "Aire acondicionado"
+      ],
+      "available": true,
+      "notes": "Ambiente silencioso"
+    },
+    {
+      "id": "room-6",
+      "name": "Salon C2",
+      "building": "Bloque Sur",
+      "capacity": 40,
+      "equipment": [
+        "Audio",
+        "Proyector",
+        "WiFi"
+      ],
+      "available": true,
+      "notes": "Reservado frecuentemente para eventos"
+    },
+    {
+      "id": "room-7",
+      "name": "Salon D1",
+      "building": "Edificio de Ingenierias",
+      "capacity": 26,
+      "equipment": [
+        "Pantalla",
+        "WiFi"
+      ],
+      "available": false,
+      "notes": "Usado para equipos pequenos"
+    },
+    {
+      "id": "room-8",
+      "name": "Salon D2",
+      "building": "Edificio de Ingenierias",
+      "capacity": 28,
+      "equipment": [
+        "Proyector",
+        "Tablero digital"
+      ],
+      "available": true,
+      "notes": "Compatible con presentaciones tecnicas"
+    },
+    {
+      "id": "room-9",
+      "name": "Salon E1",
+      "building": "Biblioteca",
+      "capacity": 16,
+      "equipment": [
+        "Mesa redonda",
+        "Pantalla"
+      ],
+      "available": false,
+      "notes": "Recomendado para sesiones pequenas"
+    },
+    {
+      "id": "room-10",
+      "name": "Salon E2",
+      "building": "Biblioteca",
+      "capacity": 22,
+      "equipment": [
+        "Pizarra",
+        "Proyector"
+      ],
+      "available": true,
+      "notes": "Buena opcion para revision de proyectos"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "reservation-1779892896728",
+      "userId": "user-1",
+      "userName": "Ana Perez",
+      "userRole": "student",
+      "date": "2026-05-29",
+      "time": "15:46",
+      "motive": "Necesito crear un proyecto",
+      "roomId": "room-3",
+      "roomName": "Salon B1",
+      "status": "approved",
+      "createdAt": "2026-05-27T14:41:36.728Z",
+      "resolvedAt": "2026-05-27T14:42:09.872Z",
+      "adminNotes": "Aprobada por el administrador"
+    },
+    {
+      "id": "reservation-1779894144680",
+      "userId": "user-1779894110143",
+      "userName": "Brayan Guzman",
+      "userRole": "student",
+      "date": "2026-05-28",
+      "time": "13:00",
+      "motive": "tutoria",
+      "roomId": "room-9",
+      "roomName": "Salon E1",
+      "status": "approved",
+      "createdAt": "2026-05-27T15:02:24.681Z",
+      "resolvedAt": "2026-05-27T15:03:37.472Z",
+      "adminNotes": "Aprobada por el administrador"
+    },
+    {
+      "id": "reservation-1779894710833",
+      "userId": "user-1779894654478",
+      "userName": "jhon william",
+      "userRole": "teacher",
+      "date": "2026-05-29",
+      "time": "08:15",
+      "motive": "clase de informartica",
+      "roomId": "room-7",
+      "roomName": "Salon D1",
+      "status": "approved",
+      "createdAt": "2026-05-27T15:11:50.833Z",
+      "resolvedAt": "2026-05-27T15:12:37.824Z",
+      "adminNotes": "Aprobada por el administrador"
+    },
+    {
+      "id": "reservation-1779894874712",
+      "userId": "user-1779894110143",
+      "userName": "Brayan Guzman",
+      "userRole": "student",
+      "date": "2026-05-16",
+      "time": "11:15",
+      "motive": "clase especial",
+      "roomId": "room-7",
+      "roomName": "Salon D1",
+      "status": "approved",
+      "createdAt": "2026-05-27T15:14:34.712Z",
+      "resolvedAt": "2026-05-27T15:15:59.832Z",
+      "adminNotes": "Aprobada por el administrador"
+    }
+  ]
+}
